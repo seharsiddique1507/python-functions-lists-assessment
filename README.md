@@ -132,13 +132,13 @@ The following cases describe expected behavior. Run the programs with these inpu
 
 | Test ID | Input / Scenario | Expected Result | Test Result |
 |---|---|---|---|
-| RC-01 | Name entered with extra spaces and lowercase letters | Name is displayed in title case without outside spaces | Pass (verified by code logic) |
-| RC-02 | Roll number `112474` | Accepted | Pass (verified by code logic) |
-| RC-03 | Roll number `11A474` | Rejected; asks again | Pass (verified by code logic) |
-| RC-04 | Subject mark `105` or `-2` | Rejected; asks again | Pass (verified by code logic) |
-| RC-05 | Subject mark entered as `abc` | Rejected; asks again | Pass (verified by code logic) |
-| RC-06 | All marks are `90` | Percentage 90.00%, grade A+, Pass | Pass (verified by code logic) |
-| RC-07 | Marks are 100, 100, 100, 100, 39 | Overall result Fail because one subject is below 40 | Pass (verified by code logic) |
+| RC-01 | Name entered with extra spaces and lowercase letters | Name is displayed in title case without outside spaces | Pass |
+| RC-02 | Roll number `112` | Accepted | Pass  |
+| RC-03 | Roll number `11A474` | Rejected; asks again | Pass |
+| RC-04 | Subject mark `105` or `-2` | Rejected; asks again | Pass |
+| RC-05 | Subject mark entered as `abc` | Rejected; asks again | Pass |
+| RC-06 | All marks are `90` | Percentage 90.00%, grade A+, Pass | Pass |
+| RC-07 | Marks are 100, 100, 100, 100, 39 | Overall result Fail because one subject is below 40 | Pass |
 | RC-08 | All five subjects have 40 marks | Percentage 40.00%, Grade Fail, Result Pass? No, Fail | Pass |
 | RC-09 | All five subjects have 50 marks | Percentage 50.00%, Grade D, Result Pass | Pass |
 | RC-10 | Marks are 90, 80, 70, 60, 50 | Percentage 70.00%, Grade B, Result Pass | Pass |
@@ -147,13 +147,13 @@ The following cases describe expected behavior. Run the programs with these inpu
 
 | Test ID | Input / Scenario | Expected Result | Test Result |
 |---|---|---|---|
-| CA-01 | Class size entered as `0` or `abc` | Rejected; asks for a positive whole number | Pass (verified by code logic) |
-| CA-02 | Mark entered as `120` or `-5` | Rejected; asks again | Pass (verified by code logic) |
-| CA-03 | Mark entered as `hello` | Rejected; asks again | Pass (verified by code logic) |
-| CA-04 | Marks 80, 95, 45, 60 | Average 70.00; 3 pass; 1 fail | Pass (verified by code logic) |
-| CA-05 | Two students share the highest mark | Both names are displayed | Pass (verified by code logic) |
-| CA-06 | Marks 40, 40, 40 | Average 40.00; no students above average; all fail | Pass (verified by code logic) |
-| CA-07 | Sorted marks for 80, 95, 45, 60 | 95, 80, 60, 45 | Pass (verified by code logic) |
+| CA-01 | Class size entered as `0` or `abc` | Rejected; asks for a positive whole number | Pass |
+| CA-02 | Mark entered as `120` or `-5` | Rejected; asks again | Pass |
+| CA-03 | Mark entered as `hello` | Rejected; asks again | Pass |
+| CA-04 | Marks 80, 95, 45, 60 | Average 70.00; 3 pass; 1 fail | Pass |
+| CA-05 | Two students share the highest mark | Both names are displayed | Pass |
+| CA-06 | Marks 40, 40, 40 | Average 40.00; no students above average; all fail | Pass |
+| CA-07 | Sorted marks for 80, 95, 45, 60 | 95, 80, 60, 45 | Pass |
 | CA-08 | One student scores exactly 50 | Student is counted as passed | Pass |
 | CA-09 | Multiple students share highest and lowest marks | All matching student names are displayed | Pass |
 | CA-10 | Class contains only one student with 75 marks | Average 75.00, highest 75, lowest 75, one pass, zero fail | Pass |
