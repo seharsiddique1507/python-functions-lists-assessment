@@ -15,9 +15,5 @@
     </tspan>
   </text>
 
-  <rect x="825" y="34" width="3" height="35" fill="#F0D2A2">
-    <animate attributeName="opacity"
-             values="1;0;1" dur="0.8s"
-             repeatCount="indefinite"/>
-  </rect>
+
 </svg>
