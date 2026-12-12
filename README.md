@@ -1,19 +1,10 @@
-&#x20;\<div align="center">
+<div align="center">
 
-\<img src="assets/banner.svg" alt="Python Functions and Lists Assessment" width="100%">
+<img src="assets/banner.svg" width="100%" alt="Python Project Banner">
 
-\<img src="assets/typing.svg" alt="Python Functions and Lists" width="85%">
+<img src="assets/typing.svg" width="85%" alt="Animated Project Tagline">
 
-
-
-\
-
-
-**Python Functions and Lists Assessment**
-
-*Learning Python through practical projects.*
-
-\</div>
+</div>
 
 ---
 
