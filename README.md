@@ -208,7 +208,7 @@ python-functions-lists-assessment/
 
 ---
 
-\<div align="center">
+<div align="center">
 
 ### ⭐ Thank You for Visiting!
 
@@ -216,4 +216,4 @@ python-functions-lists-assessment/
 
 
 
-\</div>
+</div>
