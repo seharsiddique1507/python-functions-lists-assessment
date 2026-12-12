@@ -1,11 +1,30 @@
-# Python Functions and Lists Assessment
+&#x20;\<div align="center">
 
-## Project Overview
+\<img src="assets/banner.svg" alt="Python Functions and Lists Assessment" width="100%">
+
+\<img src="assets/typing.svg" alt="Python Functions and Lists" width="85%">
+
+
+
+\
+
+
+**Python Functions and Lists Assessment**
+
+*Learning Python through practical projects.*
+
+\</div>
+
+---
+
+## 📌 Project Overview
+
 This project contains two separate beginner-friendly Python programs. The first creates an individual student's result card. The second analyses the marks of an entire class. Both programs validate user input and use clearly named functions.
 
-## Programs
+## 🚀 Programs
 
-### 1. Student Result Card Generator (`result_card_generator.py`)
+### 🎓 1. Student Result Card Generator (`result_card_generator.py`)
+
 - Collects a student's name, digit-only roll number, and marks in five subjects.
 - Validates marks from 0 to 100 and re-prompts after invalid input.
 - Cleans the student's name using `.strip()` and `.title()`.
@@ -14,7 +33,8 @@ This project contains two separate beginner-friendly Python programs. The first 
 - Gives an overall **Fail** if any subject mark is below 40, regardless of percentage.
 - Prints a formatted result card using f-strings.
 
-### 2. Class Marks Analyzer (`class_marks_analyzer.py`)
+### 📊 2. Class Marks Analyzer (`class_marks_analyzer.py`)
+
 - Asks for the number of students.
 - Stores student names and marks in separate lists using `append()`.
 - Validates each mark from 0 to 100.
@@ -24,7 +44,8 @@ This project contains two separate beginner-friendly Python programs. The first 
 - Lists students who scored above the class average.
 - Displays marks sorted from highest to lowest.
 
-## Python Concepts Used
+## 🧠 Python Concepts Used
+
 - Functions: `def`, parameters, return values, and function calls
 - Strings: `.strip()`, `.title()`, `.isdigit()`, and f-strings
 - Input validation: `while` loops, `try/except`, and conditional statements
@@ -32,30 +53,35 @@ This project contains two separate beginner-friendly Python programs. The first 
 - Dictionaries and list comprehensions
 - Arithmetic, comparisons, and Boolean conditions
 
-## Requirements
+## ⚙️ Requirements
+
 - Python 3.8 or later
 - No third-party packages are required.
 
-## How to Run
+## ▶️ How to Run
+
 Open a terminal in this project folder.
 
-Run the result card program:
+**Run the result card program:**
+
 ```bash
 python result_card_generator.py
 ```
 
-Run the class marks analyzer:
+**Run the class marks analyzer:**
+
 ```bash
 python class_marks_analyzer.py
 ```
 
 On some systems, use `python3` instead of `python`.
 
-## Sample Input and Output
+## 💻 Sample Input and Output
 
-### Program 1: Student Result Card Generator
+\<details> \<summary>\<strong>🎓 Program 1: Student Result Card Generator\</strong>\</summary>
 
-Sample input:
+**Sample input:**
+
 ```text
 Enter student name:   sehar siddique
 Enter roll number (digits only): 112
@@ -66,7 +92,8 @@ Enter marks for Physics (0-100): 81
 Enter marks for Chemistry (0-100): 90
 ```
 
-Sample output:
+**Sample output:**
+
 ```text
 ==========================================
               STUDENT RESULT CARD
@@ -87,9 +114,12 @@ Result              : Pass
 ==========================================
 ```
 
-### Program 2: Class Marks Analyzer
+\</details>
 
-Sample input:
+\<details> \<summary>\<strong>📊 Program 2: Class Marks Analyzer\</strong>\</summary>
+
+**Sample input:**
+
 ```text
 How many students are in the class? 4
 Enter student name: Ali
@@ -102,7 +132,8 @@ Enter student name: Hina
 Enter marks for Hina (0-100): 60
 ```
 
-Sample output:
+**Sample output:**
+
 ```text
 Number of students : 4
 Class average      : 70.00
@@ -124,49 +155,74 @@ Marks sorted from highest to lowest:
 45.00
 ```
 
-## Unit Cases & Test Cases with Test Results
+\</details>
+
+## 🧪 Unit Cases & Test Cases with Test Results
 
 The following cases describe expected behavior. Run the programs with these inputs to verify them on your computer.
 
-### Test Cases — Student Result Card Generator
+\<details> \<summary>\<strong>🎓 Test Cases — Student Result Card Generator (10 Cases)\</strong>\</summary>
 
-| Test ID | Input / Scenario | Expected Result | Test Result |
-|---|---|---|---|
-| RC-01 | Name entered with extra spaces and lowercase letters | Name is displayed in title case without outside spaces | Pass |
-| RC-02 | Roll number `112` | Accepted | Pass  |
-| RC-03 | Roll number `11A474` | Rejected; asks again | Pass |
-| RC-04 | Subject mark `105` or `-2` | Rejected; asks again | Pass |
-| RC-05 | Subject mark entered as `abc` | Rejected; asks again | Pass |
-| RC-06 | All marks are `90` | Percentage 90.00%, grade A+, Pass | Pass |
-| RC-07 | Marks are 100, 100, 100, 100, 39 | Overall result Fail because one subject is below 40 | Pass |
-| RC-08 | All five subjects have 40 marks | Percentage 40.00%, Grade Fail, Result Pass? No, Fail | Pass |
-| RC-09 | All five subjects have 50 marks | Percentage 50.00%, Grade D, Result Pass | Pass |
-| RC-10 | Marks are 90, 80, 70, 60, 50 | Percentage 70.00%, Grade B, Result Pass | Pass |
+| Test ID | Input / Scenario                                     | Expected Result                                        | Test Result |
+| ------- | ---------------------------------------------------- | ------------------------------------------------------ | ----------- |
+| RC-01   | Name entered with extra spaces and lowercase letters | Name is displayed in title case without outside spaces | Pass        |
+| RC-02   | Roll number `112`                                    | Accepted                                               | Pass        |
+| RC-03   | Roll number `11A474`                                 | Rejected; asks again                                   | Pass        |
+| RC-04   | Subject mark `105` or `-2`                           | Rejected; asks again                                   | Pass        |
+| RC-05   | Subject mark entered as `abc`                        | Rejected; asks again                                   | Pass        |
+| RC-06   | All marks are `90`                                   | Percentage 90.00%, grade A+, Pass                      | Pass        |
+| RC-07   | Marks are 100, 100, 100, 100, 39                     | Overall result Fail because one subject is below 40    | Pass        |
+| RC-08   | All five subjects have 40 marks                      | Percentage 40.00%, Grade Fail, Result Pass? No, Fail   | Pass        |
+| RC-09   | All five subjects have 50 marks                      | Percentage 50.00%, Grade D, Result Pass                | Pass        |
+| RC-10   | Marks are 90, 80, 70, 60, 50                         | Percentage 70.00%, Grade B, Result Pass                | Pass        |
 
-### Test Cases — Class Marks Analyzer
+\</details>
 
-| Test ID | Input / Scenario | Expected Result | Test Result |
-|---|---|---|---|
-| CA-01 | Class size entered as `0` or `abc` | Rejected; asks for a positive whole number | Pass |
-| CA-02 | Mark entered as `120` or `-5` | Rejected; asks again | Pass |
-| CA-03 | Mark entered as `hello` | Rejected; asks again | Pass |
-| CA-04 | Marks 80, 95, 45, 60 | Average 70.00; 3 pass; 1 fail | Pass |
-| CA-05 | Two students share the highest mark | Both names are displayed | Pass |
-| CA-06 | Marks 40, 40, 40 | Average 40.00; no students above average; all fail | Pass |
-| CA-07 | Sorted marks for 80, 95, 45, 60 | 95, 80, 60, 45 | Pass |
-| CA-08 | One student scores exactly 50 | Student is counted as passed | Pass |
-| CA-09 | Multiple students share highest and lowest marks | All matching student names are displayed | Pass |
-| CA-10 | Class contains only one student with 75 marks | Average 75.00, highest 75, lowest 75, one pass, zero fail | Pass |
+\<details> \<summary>\<strong>📊 Test Cases — Class Marks Analyzer (10 Cases)\</strong>\</summary>
 
-## Author Details
+| Test ID | Input / Scenario                                 | Expected Result                                           | Test Result |
+| ------- | ------------------------------------------------ | --------------------------------------------------------- | ----------- |
+| CA-01   | Class size entered as `0` or `abc`               | Rejected; asks for a positive whole number                | Pass        |
+| CA-02   | Mark entered as `120` or `-5`                    | Rejected; asks again                                      | Pass        |
+| CA-03   | Mark entered as `hello`                          | Rejected; asks again                                      | Pass        |
+| CA-04   | Marks 80, 95, 45, 60                             | Average 70.00; 3 pass; 1 fail                             | Pass        |
+| CA-05   | Two students share the highest mark              | Both names are displayed                                  | Pass        |
+| CA-06   | Marks 40, 40, 40                                 | Average 40.00; no students above average; all fail        | Pass        |
+| CA-07   | Sorted marks for 80, 95, 45, 60                  | 95, 80, 60, 45                                            | Pass        |
+| CA-08   | One student scores exactly 50                    | Student is counted as passed                              | Pass        |
+| CA-09   | Multiple students share highest and lowest marks | All matching student names are displayed                  | Pass        |
+| CA-10   | Class contains only one student with 75 marks    | Average 75.00, highest 75, lowest 75, one pass, zero fail | Pass        |
+
+\</details>
+
+## 👩‍💻 Author Details
+
 - **Name:** Sehar Siddique
 - **GitHub Username:** `seharsiddique1507`
-- **Email:** seharsiddique15@gmail.com
+- **Email:** [seharsiddique15@gmail.com](mailto\:seharsiddique15@gmail.com)
 
-## Project Structure
+## 📁 Project Structure
+
 ```text
 python-functions-lists-assessment/
+│
+├── assets/
+│   ├── banner.svg
+│   └── typing.svg
+│
 ├── result_card_generator.py
 ├── class_marks_analyzer.py
 └── README.md
 ```
+
+---
+
+\<div align="center">
+
+### ⭐ Thank You for Visiting!
+
+**Learning Python, one project at a time.**
+
+
+
+\</div>

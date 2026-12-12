@@ -1,3 +1,4 @@
+
 # Student Result Card Generator
 # This program collects one student's details and prints a result card.
 

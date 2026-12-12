@@ -1,0 +1,23 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 100">
+  <rect width="900" height="100" rx="18" fill="#102B4E"/>
+
+  <text x="450" y="57" text-anchor="middle"
+        font-family="Arial, sans-serif"
+        font-size="27" font-weight="bold"
+        fill="#F0D2A2">
+    <tspan opacity="0">
+      Learn Python · Build Programs · Analyze Data
+      <animate attributeName="opacity"
+               values="0;1;1;0"
+               keyTimes="0;0.15;0.85;1"
+               dur="5s" repeatCount="indefinite"/>
+    </tspan>
+  </text>
+
+  <rect x="825" y="34" width="3" height="35" fill="#F0D2A2">
+    <animate attributeName="opacity"
+             values="1;0;1" dur="0.8s"
+             repeatCount="indefinite"/>
+  </rect>
+</svg>
