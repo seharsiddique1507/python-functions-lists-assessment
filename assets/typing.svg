@@ -76,14 +76,7 @@
 
 </g>
 
-<!-- Blinking cursor -->
-<rect x="930" y="48" width="4" height="35"
-  rx="2" fill="url(#typingGold)"
-  filter="url(#softGlow)">
-  <animate attributeName="opacity"
-    values="1;0;1" dur=".8s"
-    repeatCount="indefinite"/>
-</rect>
+
 
 <!-- Bottom progress animation -->
 <rect x="30" y="119" width="940" height="2"
