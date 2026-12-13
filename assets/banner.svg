@@ -1,72 +1,221 @@
 
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 350">
-  <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#071A35"/>
-      <stop offset="100%" stop-color="#163B67"/>
-    </linearGradient>
-    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#D9A86C"/>
-      <stop offset="100%" stop-color="#F2D5A5"/>
-    </linearGradient>
-  </defs>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 390">
 
-  <rect width="1200" height="350" rx="28" fill="url(#bg)"/>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0%" stop-color="#071A35">
+      <animate attributeName="stop-color"
+        values="#071A35;#10294D;#171C42;#071A35"
+        dur="12s" repeatCount="indefinite"/>
+    </stop>
+    <stop offset="100%" stop-color="#163B67">
+      <animate attributeName="stop-color"
+        values="#163B67;#26345E;#174B65;#163B67"
+        dur="12s" repeatCount="indefinite"/>
+    </stop>
+  </linearGradient>
 
-  <circle cx="1050" cy="65" r="150" fill="#FFFFFF" opacity=".035"/>
-  <circle cx="1100" cy="290" r="115" fill="#FFFFFF" opacity=".04"/>
+  <linearGradient id="gold">
+    <stop offset="0%" stop-color="#D9A86C"/>
+    <stop offset="50%" stop-color="#FFF0C9"/>
+    <stop offset="100%" stop-color="#D9A86C"/>
+    <animate attributeName="x1" values="0%;100%;0%"
+      dur="5s" repeatCount="indefinite"/>
+  </linearGradient>
 
-  <path d="M0 285 Q300 220 580 300 T1200 250"
-        fill="none" stroke="#D9A86C" stroke-width="2" opacity=".35">
-    <animate attributeName="d"
-      values="M0 285 Q300 220 580 300 T1200 250;M0 260 Q300 320 580 250 T1200 290;M0 285 Q300 220 580 300 T1200 250"
+  <filter id="glow">
+    <feGaussianBlur stdDeviation="4" result="blur"/>
+    <feMerge>
+      <feMergeNode in="blur"/>
+      <feMergeNode in="SourceGraphic"/>
+    </feMerge>
+  </filter>
+
+  <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+    <path d="M40 0H0V40" fill="none"
+      stroke="#FFFFFF" stroke-opacity=".045"/>
+  </pattern>
+</defs>
+
+<!-- Background -->
+<rect width="1200" height="390" rx="28" fill="url(#bg)"/>
+<rect width="1200" height="390" rx="28" fill="url(#grid)"/>
+
+<!-- Background glowing circles -->
+<circle cx="1080" cy="70" r="125" fill="#60A5FA" opacity=".06">
+  <animate attributeName="r" values="100;145;100"
+    dur="7s" repeatCount="indefinite"/>
+</circle>
+
+<circle cx="80" cy="350" r="140" fill="#D9A86C" opacity=".06">
+  <animate attributeName="r" values="120;165;120"
+    dur="8s" repeatCount="indefinite"/>
+</circle>
+
+<!-- Moving orbit -->
+<g transform="translate(1030 185)">
+  <ellipse rx="125" ry="72" fill="none"
+    stroke="#D9A86C" stroke-opacity=".2"
+    stroke-width="1.5" transform="rotate(-30)">
+    <animateTransform attributeName="transform"
+      type="rotate" from="0" to="360"
+      dur="30s" repeatCount="indefinite"/>
+  </ellipse>
+
+  <circle cx="125" cy="0" r="5" fill="#F2D5A5"
+    filter="url(#glow)">
+    <animateTransform attributeName="transform"
+      type="rotate" from="0" to="360"
       dur="8s" repeatCount="indefinite"/>
-  </path>
+  </circle>
+</g>
 
-  <g transform="translate(85 95)">
-    <rect width="112" height="112" rx="24" fill="#D9A86C"/>
-    <text x="56" y="75" text-anchor="middle"
-          font-family="monospace" font-size="62"
-          font-weight="bold" fill="#071A35">&lt;/&gt;</text>
-  </g>
+<!-- Animated particles -->
+<g fill="#F2D5A5">
+  <circle cx="720" cy="65" r="3">
+    <animate attributeName="cy" values="65;35;65"
+      dur="4s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values=".2;1;.2"
+      dur="4s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="850" cy="315" r="4">
+    <animate attributeName="cy" values="315;275;315"
+      dur="5s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values=".2;1;.2"
+      dur="3s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="1120" cy="110" r="3">
+    <animate attributeName="cy" values="110;145;110"
+      dur="3s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="650" cy="300" r="3">
+    <animate attributeName="opacity" values=".2;1;.2"
+      dur="2s" repeatCount="indefinite"/>
+  </circle>
+</g>
 
-  <text x="235" y="105" fill="#E8C99D"
-        font-family="Arial, sans-serif" font-size="22"
-        letter-spacing="5" font-weight="bold">
+<!-- Left icon -->
+<g transform="translate(80 105)">
+  <rect width="112" height="112" rx="25"
+    fill="#D9A86C" opacity=".12"
+    stroke="#F2D5A5" stroke-width="2"/>
+
+  <rect x="7" y="7" width="98" height="98" rx="21"
+    fill="#D9A86C">
+    <animate attributeName="opacity"
+      values=".75;1;.75" dur="3s"
+      repeatCount="indefinite"/>
+  </rect>
+
+  <text x="56" y="76" text-anchor="middle"
+    font-family="monospace" font-size="57"
+    font-weight="bold" fill="#071A35">&lt;/&gt;</text>
+</g>
+
+<!-- Main heading -->
+<g font-family="Arial, sans-serif">
+
+  <text x="230" y="100" fill="#E8C99D"
+    font-size="20" letter-spacing="6"
+    font-weight="bold">
     PYTHON PROJECT SHOWCASE
   </text>
 
-  <text x="230" y="175" fill="#FFFFFF"
-        font-family="Arial, sans-serif" font-size="54"
-        font-weight="bold">
-    FUNCTIONS &amp; LISTS
+  <text x="225" y="174" fill="#FFFFFF"
+    font-size="55" font-weight="bold">
+    FUNCTIONS
+    <tspan fill="#D9A86C">&amp;</tspan>
+    LISTS
   </text>
 
-  <rect x="235" y="200" width="390" height="4"
-        rx="2" fill="url(#accent)"/>
+  <rect x="230" y="198" width="420" height="4"
+    rx="2" fill="url(#gold)">
+    <animate attributeName="width"
+      values="0;420;420" keyTimes="0;.6;1"
+      dur="3s" fill="freeze"/>
+  </rect>
 
-  <text x="235" y="245" fill="#DCE6F2"
-        font-family="Arial, sans-serif" font-size="23">
-    Assessment · Two Practical Python Programs
+  <text x="230" y="244" fill="#DCE6F2"
+    font-size="21">
+    Two Practical Python Programs
   </text>
 
-  <text x="235" y="285" fill="#AFC3DA"
-        font-family="Arial, sans-serif" font-size="17">
+  <text x="230" y="290" fill="#AFC3DA"
+    font-size="16" letter-spacing="3">
     LEARN  •  BUILD  •  ANALYZE
   </text>
 
-  <g fill="#D9A86C">
-    <circle cx="1000" cy="130" r="5">
-      <animate attributeName="opacity" values=".3;1;.3"
-               dur="2s" repeatCount="indefinite"/>
-    </circle>
-    <circle cx="1070" cy="180" r="7">
-      <animate attributeName="opacity" values="1;.3;1"
-               dur="3s" repeatCount="indefinite"/>
-    </circle>
-    <circle cx="950" cy="230" r="4">
-      <animate attributeName="opacity" values=".3;1;.3"
-               dur="2.5s" repeatCount="indefinite"/>
-    </circle>
+</g>
+
+<!-- Animated code window -->
+<g transform="translate(790 85)">
+  <rect width="320" height="215" rx="17"
+    fill="#081629" stroke="#D9A86C"
+    stroke-opacity=".55" stroke-width="1.5"/>
+
+  <rect width="320" height="42" rx="17"
+    fill="#1B3454"/>
+  <rect y="25" width="320" height="17" fill="#1B3454"/>
+
+  <circle cx="22" cy="21" r="5" fill="#FB7185"/>
+  <circle cx="41" cy="21" r="5" fill="#FBBF24"/>
+  <circle cx="60" cy="21" r="5" fill="#34D399"/>
+
+  <text x="90" y="26" font-family="monospace"
+    font-size="12" fill="#B9C9DC">python_project.py</text>
+
+  <g font-family="monospace" font-size="15">
+    <text x="20" y="76" fill="#C4B5FD">def</text>
+    <text x="54" y="76" fill="#7DD3FC">analyze</text>
+    <text x="120" y="76" fill="#FFFFFF">():</text>
+
+    <text x="36" y="108" fill="#A5F3FC">marks</text>
+    <text x="90" y="108" fill="#FFFFFF">= [90, 85, 95]</text>
+
+    <text x="36" y="140" fill="#C4B5FD">for</text>
+    <text x="67" y="140" fill="#E2E8F0">mark in marks:</text>
+
+    <text x="53" y="172" fill="#7DD3FC">print</text>
+    <text x="98" y="172" fill="#F2D5A5">(mark)</text>
   </g>
+
+  <rect x="20" y="188" width="10" height="3"
+    fill="#D9A86C">
+    <animate attributeName="opacity"
+      values="1;0;1" dur=".8s"
+      repeatCount="indefinite"/>
+  </rect>
+</g>
+
+<!-- Animated mini chart -->
+<g transform="translate(855 320)" fill="#D9A86C">
+  <rect x="0" y="0" width="12" height="30" rx="3">
+    <animate attributeName="height" values="10;30;10"
+      dur="2s" repeatCount="indefinite"/>
+    <animate attributeName="y" values="20;0;20"
+      dur="2s" repeatCount="indefinite"/>
+  </rect>
+  <rect x="22" y="0" width="12" height="30" rx="3">
+    <animate attributeName="height" values="20;12;20"
+      dur="2.5s" repeatCount="indefinite"/>
+    <animate attributeName="y" values="10;18;10"
+      dur="2.5s" repeatCount="indefinite"/>
+  </rect>
+  <rect x="44" y="0" width="12" height="30" rx="3">
+    <animate attributeName="height" values="15;30;15"
+      dur="1.8s" repeatCount="indefinite"/>
+    <animate attributeName="y" values="15;0;15"
+      dur="1.8s" repeatCount="indefinite"/>
+  </rect>
+</g>
+
+<!-- Bottom animated line -->
+<path d="M0 365 Q300 325 600 365 T1200 350"
+  fill="none" stroke="#D9A86C"
+  stroke-width="2" opacity=".5">
+  <animate attributeName="d"
+    values="M0 365 Q300 325 600 365 T1200 350;M0 350 Q300 385 600 345 T1200 365;M0 365 Q300 325 600 365 T1200 350"
+    dur="8s" repeatCount="indefinite"/>
+</path>
+
 </svg>
