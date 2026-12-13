@@ -1,9 +1,14 @@
+
+
 <div align="center">
 
-<img src="assets/banner.svg" width="100%" alt="Python Project Banner">
-<img src="assets/typing.svg" width="85%" alt="Animated Project Tagline">
+<img src="assets/banner.svg?v=2" width="100%" alt="Python Project Banner">
+
+<img src="assets/typing.svg?v=2" width="85%" alt="Animated Project Tagline">
 
 </div>
+
+
 
 ---
 
